@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Boyfriend's Day</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#000;
+}
+
+/* Moving Background */
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-2;
+}
+
+.background img{
+    position:absolute;
+    width:320px;
+    opacity:0.30;
+    animation:float 25s linear infinite;
+}
+
+.background img:nth-child(1){
+    top:10%;
+    left:-350px;
+}
+
+.background img:nth-child(2){
+    bottom:10%;
+    right:-350px;
+    animation-duration:30s;
+    animation-direction:reverse;
+}
+
+@keyframes float{
+    from{
+        transform:translateX(-200px) rotate(0deg);
+    }
+    to{
+        transform:translateX(1700px) rotate(360deg);
+    }
+}
+
+/* Dark Overlay */
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+    z-index:-1;
+}
+
+/* Message Box */
+.container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(255,255,255,0.2);
+}
+
+h1{
+    font-size:55px;
+    color:#FFD700;
+}
+
+p{
+    margin-top:20px;
+    font-size:24px;
+}
+
+.signature{
+    margin-top:30px;
+    font-size:30px;
+    color:#00ffcc;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:10px;
+    font-size:18px;
+    color:#ddd;
+}
+</style>
+
+</head>
+<body>
+
+<div class="background">
+    <img src="mercedes.jpg" alt="Mercedes">
+    <img src="bmw.jpg" alt="BMW">
+</div>
+
+<div class="overlay"></div>
+
+<div class="container">
+    <div class="card">
+        <h1>💙 Happy Boyfriend's Day 💙</h1>
+
+        <p>
+            Wishing all my amazing male friends a Happy Boyfriend's Day!<br><br>
+            Stay blessed, keep smiling, and continue chasing your dreams.
+        </p>
+
+        <div class="signature">— From Onno ❤️</div>
+
+        <div class="footer">
+            Mercedes-Benz • BMW • Success • Brotherhood
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
